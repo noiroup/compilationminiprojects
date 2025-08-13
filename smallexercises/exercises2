@@ -1,0 +1,6 @@
+def my_function(word):
+    return word [::-1]
+
+my_word = my_function("I love the ocean")
+
+print(my_word)
